@@ -1,10 +1,12 @@
 # Hola, soy Francisco Lacabanne 👋
 
-Desarrollador full stack de Argentina. Construyo sitios, paneles de administración y sistemas de gestión a medida, y actualmente trabajo en implementaciones de **Odoo 18**.
+Desarrollador de software de Paraná, Argentina. Desarrollo aplicaciones web con **Java + Spring Boot** en el backend y **React** en el frontend, y actualmente trabajo en implementaciones de **Odoo 18**.
+
+También soy cofundador de **Foglar**, metalúrgica artesanal de Paraná.
 
 ### 🛠️ Stack
-**Frontend:** TypeScript · React · Next.js · Tailwind CSS · three.js  
-**Backend:** Node.js · Prisma · Python · C# · Java  
+**Backend:** Java · Spring Boot · Node.js · Prisma · Python · C#  
+**Frontend:** React · TypeScript · Next.js · Tailwind CSS · three.js  
 **ERP:** Odoo  
 **Datos:** SQL · R
 
@@ -13,7 +15,8 @@ Desarrollador full stack de Argentina. Construyo sitios, paneles de administraci
 - Aprendiendo sobre el funcionamiento interno de [nginx](https://github.com/nginx/nginx)
 
 ### 📫 Contacto
-<!-- LinkedIn / email / web: completar -->
+[![Web](https://img.shields.io/badge/franlaca.com-000?style=flat&logo=googlechrome&logoColor=white)](https://franlaca.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-lacabanne-a55329257/)
 
 ---
 *La mayoría de mis proyectos son privados (trabajo para clientes); el gráfico de contribuciones incluye esa actividad.*
